@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="CMS API Automation Suite" verbose="1">
+    <test name="CMS API Tests">
+        <classes>
+            <class name="tests.AuthTest"/>
+            <class name="tests.CustomerTest"/>
+            <class name="tests.CardTest"/>
+        </classes>
+    </test>
+</suite>
