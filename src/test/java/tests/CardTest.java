@@ -8,5 +8,6 @@ public class CardTest {
     public void verifyGetCardsTestPlaceholder() {
         // TODO: Add a Rest Assured request when your card endpoint is available.
         System.out.println("Card test placeholder - configure the card endpoint and test data.");
+
     }
 }
